@@ -1,0 +1,58 @@
+# Stock Market Trend Prediction System
+
+## Description
+This project predicts **stock market trends** using a combination of **LSTM models** and **Large Language Models (LLMs)** for sentiment analysis. It provides next-day stock movement predictions, volatility estimation, and sector performance insights.
+
+### Features
+- **Price Trend Prediction:** Uses **LSTM** to predict next-day stock prices.  
+- **Sentiment Analysis:** Uses **FinBERT** or similar models to gauge market sentiment from news and social media.  
+- **Volatility Estimation:** Predicts stock volatility for better risk management.  
+- **Sector Comparison:** Compares sector performance to identify trends.  
+- **Streamlit Dashboard:** Interactive app to visualize predictions and analysis.  
+
+## Project Structure
+
+
+stock_market_prediction/
+├── data/ # Historical stock data, news data
+├── models/
+│ ├── lstm_model.py # LSTM model for price prediction
+│ ├── sentiment_model.py # FinBERT / LLM sentiment analysis
+├── app/
+│ └── streamlit_app.py # Streamlit dashboard
+├── images/ # Example screenshots
+│ ├── img1.png
+│ ├── img2.png
+│ └── img3.png
+├── README.md
+└── requirements.txt
+
+
+## Technologies Used
+- Python
+- Pandas & NumPy
+- TensorFlow / PyTorch (for LSTM)
+- scikit-learn
+- Transformers / HuggingFace (LLM for sentiment analysis)
+- Streamlit (interactive dashboard)
+- Matplotlib / Seaborn (visualizations)
+
+## Installation
+1. Clone the repository:
+   ```bash
+   git clone <your-repo-url>
+
+Navigate to the project folder:
+
+cd stock_market_prediction
+
+Install dependencies:
+
+pip install -r requirements.txt
+Usage
+
+Run the Streamlit dashboard:
+
+streamlit run app/streamlit_app.py
+
+Explore stock trend predictions, sentiment analysis, and sector comparisons.
